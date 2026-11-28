@@ -1,6 +1,8 @@
 ---
 name: video-master-suite
 description: 视频全能大师——整合所有视频相关技能的统一大技能包。覆盖六大任务类型：短剧/剧情片全流程制作、通用商业视频创作、视频素材处理与后期、在线视频提取与分析、音频制作与处理、图片资产生成。内置标准九步工作流（需求澄清→剧本→分镜→资产→提示词→生成→审核→后期→交付），自动路由到20+子技能（ai-drama-master-suite、doubao-creative-drama、jimeng-studio、jimeng-director、doubao-creative-video、seedance-25、seedream-50、seed-audio、image-reference、byted-mediakit-video/editing/audio/image、doubao-video-extract、jianying-editor、doubao-creative-design等），明确每一步调用哪个子技能、哪些技能可融合串联、哪些有重叠需去重。全局铁律：Seedance 2.5为最高优先级视频生成引擎，提示词原文透传；视频直接生成（不设生成前阻断），生成后把成片+完整脚本/分镜+完整视频提示词（@已审核资产）一起给用户看，用户认可才生成下一个，逐个生成逐个审核、禁止未认可批量自动出片；强制图生视频并@艾特人物参考图。本技能为路由总控，已执行「阶段门控总则」：不再自动端到端跑完全流程，每个子技能/阶段结束即⛔暂停—给下一步选项—等用户明确确认后再路由；美术资产（角色/场景/道具/关键画面）AI 可直接调用文生图生成，但每张/批出图必交付用户审核（成图+提示词+三维），通过才定稿@（用户自制为可选）；视频生成仍由被路由的下游/AI 执行。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 视频全能大师（Video Master Suite）

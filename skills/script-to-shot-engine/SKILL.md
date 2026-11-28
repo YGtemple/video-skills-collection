@@ -1,6 +1,8 @@
 ---
 name: script-to-shot-engine
 description: 基于用户已有的人物、场景、武器与道具美术资产，把打戏、动作场面或对白驱动的对峙文戏（剧本、分场、桥段）设计为动作与张力因果链，并生成简洁、去重、可直接投喂 Seedance 等视频模型的单段或连续多 Clip 提示词。适用于真人、武侠、冷兵器、枪战、玄幻、2D 动画或 3D Boss 战的打斗与追逐，也适用于多人谈判、审问、摊牌、决裂等以台词、视线和微动作推进的室内对峙场景；支持一镜到底、长篇拆段、提高动作可读性、打击感与资产连续性。不用于生成美术资产、分镜宫格或自动评价成片。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # Script-to-Shot Engine v2.3.2

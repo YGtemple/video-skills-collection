@@ -41,7 +41,7 @@ npx degit YGtemple/video-skills-collection/skills/ai-drama-master-suite my-skill
 
 ---
 
-## 📚 技能清单（20 个）
+## 📚 技能清单（21 个）
 
 ### 🎬 第一梯队：核心总控（先用这些）
 
@@ -62,6 +62,7 @@ npx degit YGtemple/video-skills-collection/skills/ai-drama-master-suite my-skill
 | **`剧本创作工作室`** | 中文影视剧本工作室 | 35 个 | 712 KB | 中文剧本、竖屏短剧、动画、动态漫的故事开发与剧本诊断 |
 | **`blockbuster-script-director`** | 爆款剧本改编导演 | 4 个 | 48 KB | 把小说/梗概/原创剧本改编升级为短剧、漫剧、微电影 |
 | **`ai-story-vault`** | 爆款故事研究智库 | 7 个 | 99 KB | 联网检索抖音/B站/快手爆款，拆解爆款逻辑，辅助原创选题 |
+| **`video-script-reverse`** | 视频内容反推 | 2 个脚本 | 36 KB | ASR 台词 + scdet 镜头边界 + 单张拼图，把已有视频还原成剧本或分镜，不做密集抽帧 |
 
 ---
 
@@ -119,7 +120,7 @@ video-skills-collection/
 │   │   └── references/          ← 43 个方法论文档
 │   ├── video-master-suite/
 │   ├── drama-master/
-│   └── ...（共 20 个技能）
+│   └── ...（共 21 个技能）
 └── LICENSE
 ```
 
@@ -159,6 +160,12 @@ jianying-editor（剪辑交付）
 jimeng-studio（剧本+资产+分镜） → jimeng-short-drama-director（执行+审核）
 ```
 
+### 路径 D：把已有视频反推成剧本
+
+```
+video-script-reverse（ASR + 镜头检测 + 单张拼图） → 剧本骨架 → 人工核对专有名词与画面推断
+```
+
 ---
 
 ## ⚠️ 使用前必读
@@ -182,6 +189,7 @@ jimeng-studio（剧本+资产+分镜） → jimeng-short-drama-director（执行
 部分技能依赖特定平台 API：
 - `jianying-editor` 依赖剪映桌面版 + 自动化工具
 - `ai-story-vault` 需要联网搜索能力
+- `video-script-reverse` 需要 FFmpeg，以及 OpenAI 兼容的 ASR / 视觉模型端点与凭据（通过环境变量配置）
 - 视频生成类技能默认面向 Seedance 2.5 / 即梦 / 可灵
 
 ---
@@ -190,7 +198,7 @@ jimeng-studio（剧本+资产+分镜） → jimeng-short-drama-director（执行
 
 | 指标 | 数值 |
 |---|---|
-| 技能总数 | 20 个 |
+| 技能总数 | 21 个 |
 | 参考文档总数 | 约 190 个 Markdown |
 | 仓库总大小 | 约 12 MB |
 | 覆盖环节 | 选题 → 剧本 → 分镜 → 资产 → 提示词 → 生成 → 审核 → 交付 |

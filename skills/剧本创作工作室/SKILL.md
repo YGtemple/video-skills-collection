@@ -1,6 +1,8 @@
 ---
-name: 剧本创作工作室
+name: chinese-script-studio
 description: 用于中文影视剧本、竖屏短剧、动画和动态漫画的故事开发、完整剧本写作、剧本诊断、台词精修、角色场景资产、AI 视频分镜、视频生成提示词及后期配乐声音设计。适用于从零创作或只处理其中一个阶段；普通营销文案、代码脚本和非剧情写作不默认触发。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 剧本创作工作室

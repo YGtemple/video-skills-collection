@@ -1,6 +1,8 @@
 ---
 name: video-ref-image-master
 description: "图生视频参考图深度遵循技能。当用户提供参考图片（角色设定图、场景图、道具图、分镜图等）并要求生成视频、保持角色/场景/服装一致性、严格遵循参考图细节、解决角色变脸或场景漂移问题时使用。覆盖单图/多图参考分析、提示词精准转化、角色一致性、跨镜连贯性、常见问题排查。适用于短剧、动态漫、宣传片、产品视频等所有需要参考图驱动的视频生成场景。"
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # Video Ref Image Master

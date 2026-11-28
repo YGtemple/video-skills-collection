@@ -13,6 +13,8 @@ metadata:
     primaryEnv: JY_SKILL_ROOT
     emoji: "🎬"
     homepage: https://github.com/isYangs/jianying-editor-skill
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # JianYing Editor Skill — Ultimate Automation Router

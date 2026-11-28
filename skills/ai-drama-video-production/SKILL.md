@@ -1,6 +1,8 @@
 ---
 name: ai-drama-video-production
 description: AI动态漫/短剧视频制作全流程技能。适用于基于角色设定和分镜脚本，逐片段生成校园/青春/剧情类AI动态漫视频。覆盖参考图引用、提示词工程、角色一致性、片段连贯性、声音规范、去水印、后期合成全链路。强制使用image_to_video + 参考图驱动，保证角色面部/发型/服装一致性。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # AI 动态漫视频制作技能

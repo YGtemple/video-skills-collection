@@ -11,3 +11,8 @@ Thumbs.db
 
 # 大文件（如需可自行移除）
 # *.mp4
+
+# 本地备份与反推输出
+*.bak
+*.bak-*
+extract-out/

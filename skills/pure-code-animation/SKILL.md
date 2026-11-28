@@ -6,6 +6,8 @@ description: >-
   （中文人声旁白可用 TTS，是唯一例外）。用于：做一支纯代码动画、把同一引擎换成新视觉风格或新题材、
   给动画加中文人声解说、批量产出 30 秒讽刺/科普短片。触发词：纯代码动画、用代码做动画/视频、
   code animation、fifi 动画、SVG 动画成片、换风格/换皮肤、30 秒动画、纯代码短片。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 纯代码动画（Pure-Code Animation）

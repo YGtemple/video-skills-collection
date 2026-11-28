@@ -1,6 +1,8 @@
 ---
 name: drama-storyboard-director
 description: 从业20年的短剧分镜导演——根据已有剧本输出专业分镜脚本。横屏16:9、全程无字幕、每1-3秒一个信息点、人物特点90秒内通过剧情立住、矛盾设计引发社会共鸣、多景别快切、反应镜头穿插、情绪波峰波谷、爽点爆点加密、角色合理性自查。用于即梦AI视频生成、短视频短剧分镜拆解、剧本→可拍摄镜头表。严格保留原剧本台词不改写。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 短剧分镜导演（drama-storyboard-director）

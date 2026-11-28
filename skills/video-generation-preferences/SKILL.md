@@ -1,6 +1,8 @@
 ---
 name: video-generation-preferences
 description: 用户专属视频生成硬约束。每次生成视频前必须读取本技能，确保所有产物符合用户个人偏好。触发场景：任何文生视频、图生视频、AI视频、短剧视频、动态漫视频、广告视频、口播视频生成任务。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 用户视频生成硬约束

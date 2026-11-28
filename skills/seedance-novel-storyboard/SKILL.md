@@ -1,6 +1,8 @@
 ---
 name: seedance-novel-storyboard
 description: Seedance2.5 小说自动转长视频连续分镜技能。当用户粘贴小说/故事原文片段，要求拆分镜头、生成分镜脚本、转成 AI 视频提示词、制作连续长视频分镜、多单元拼接长视频时使用。自动切割 15 秒叙事单元（单镜头≥2秒），绑定说话角色动作/语气/表情，为全部入镜人物补充神态视线，生成跨单元连续性锚点，输出可直接投喂 Seedance2.5 的标准化分镜脚本。触发词：小说转分镜、小说转动画/视频、连续分镜、长视频分镜、分镜脚本、Seedance 分镜、15秒叙事单元。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # Seedance2.5｜小说自动转长视频连续分镜 Skill

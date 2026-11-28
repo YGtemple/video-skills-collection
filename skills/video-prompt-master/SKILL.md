@@ -1,6 +1,8 @@
 ---
 name: video-prompt-master
 description: 视频提示词生成大师——整合四大专业视频提示词生成模块：电商TVC广告（单图产品图→30秒Seedance 2.5广告片）、宋式田园美学（MJ V8图片提示词→4秒视频动效）、中式诗意巨物美学（MJ V8超现实世界→4秒视频动效）、AI高燃打斗（一句话→30秒打斗分镜提示词）。用于产品广告、田园生活、超现实奇观、动作打戏等视频提示词生成场景。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 视频提示词生成大师

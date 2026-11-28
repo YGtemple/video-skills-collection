@@ -1,6 +1,8 @@
 ---
 name: shortfilm-assembly-line
 description: 主旋律 / 革命历史题材写实短片的全自动全流程编排（考据→剧本→资产→视频→自检→剪辑→交付），默认范式为"解放"题材、贾樟柯式纪实影像、孩子催泪主线、Seedream 5.0 出资产、Seedance 2.5 出 30 秒单元、ffmpeg 剪辑。当用户要做"解放/解放战争/某地区解放/某民族解放/革命历史/红色题材"的短片、微电影、AI 影片，并要求全流程自主完成、只看成片时使用。已验证范本：《金珠玛米》（解放西藏）、《解放东北》。
+disable-model-invocation: true
+user-invocable: true
 ---
 
 # 写实短片 · 全自动流水线
